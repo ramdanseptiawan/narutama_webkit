@@ -11,7 +11,9 @@
 ![UI](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?logo=kotlin&logoColor=white)
 ![Build](https://img.shields.io/badge/Gradle-9.1.0%20%7C%20AGP%209.0.1-02303A?logo=gradle&logoColor=white)
 
-[Overview](#overview) · [Requirements](#system-requirements) · [Interface](#interface-preview) · [Architecture](#system-architecture) · [Build](#building-the-apk) · [Verification](#production-readiness)
+[![License](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
+
+[Overview](#overview) · [Requirements](#system-requirements) · [Interface](#interface-preview) · [Architecture](#system-architecture) · [Build](#building-the-apk) · [Verification](#production-readiness) · [License](#license-and-attribution)
 
 </div>
 
@@ -305,3 +307,9 @@ The supporting specifications and lab reports are in Indonesian.
 - [Laravel and PostgreSQL template](templates/laravel-postgres/README.md)
 - [Client Demo snapshot gate](hosting/demo/README.md)
 - [Device validation and build evidence](docs/evidence/g0.md)
+
+## License and Attribution
+
+Copyright 2026 Ramdan Septiawan. Narutama Web DevKit is licensed under the [Apache License 2.0](LICENSE) unless otherwise specified. See [NOTICE](NOTICE) for attribution.
+
+The [Laravel template](templates/laravel-postgres/LICENSE) retains its MIT license. Third-party libraries, runtime payloads, and optional CLI engines have separate terms. Review the [third-party notices](THIRD_PARTY_NOTICES.md) before distributing an APK.
