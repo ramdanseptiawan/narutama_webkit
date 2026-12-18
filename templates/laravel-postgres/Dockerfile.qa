@@ -1,0 +1,15 @@
+FROM narutama-webkit-react-qa:0.1
+
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends \
+        ca-certificates composer php8.4-fpm php8.4-mbstring php8.4-pgsql php8.4-xml unzip \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /opt/narutama-laravel
+COPY composer.json composer.lock ./
+RUN COMPOSER_ALLOW_SUPERUSER=1 composer install --no-dev --no-scripts --no-plugins --no-interaction --no-autoloader
+COPY . .
+RUN COMPOSER_ALLOW_SUPERUSER=1 composer dump-autoload --no-dev --no-scripts --no-plugins \
+    && chown -R www-data:www-data storage bootstrap/cache
+
+CMD ["sh", "/opt/narutama-laravel/qa/smoke.sh"]

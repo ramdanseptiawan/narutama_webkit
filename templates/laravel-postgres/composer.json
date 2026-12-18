@@ -1,0 +1,14 @@
+{
+  "$schema": "https://getcomposer.org/schema.json",
+  "name": "narutama/notes-laravel",
+  "type": "project",
+  "description": "Narutama Laravel and PostgreSQL notes template",
+  "license": "MIT",
+  "require": {
+    "php": "^8.3",
+    "ext-pdo_pgsql": "*",
+    "laravel/framework": "^13.17"
+  },
+  "autoload": { "psr-4": { "App\\": "app/" } },
+  "config": { "optimize-autoloader": true, "preferred-install": "dist", "sort-packages": true }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "narutama-demo-gate",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test" },
+  "dependencies": { "jose": "6.3.1" }
+}

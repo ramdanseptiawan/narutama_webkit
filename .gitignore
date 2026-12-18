@@ -1,0 +1,22 @@
+.gradle/
+.kotlin/
+**/build/
+local.properties
+*.jks
+*.keystore
+.DS_Store
+**/__pycache__/
+**/node_modules/
+**/dist/
+
+# Local IDE state, credentials and packaged builds
+.idea/
+*.iml
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.key
+*.apk
+*.aab

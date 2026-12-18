@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "recordedAt": "2026-12-18T03:25:58.849569Z",
+  "device": {
+    "model": "Google sdk_gphone16k_arm64",
+    "os": "15",
+    "sdk": 35,
+    "target": 36,
+    "abis": [
+      "arm64-v8a"
+    ],
+    "build": "0.1.0-g0-react-lab (release)",
+    "emulator": true,
+    "hardware": "ranchu",
+    "fingerprint": "google\/sdk_gphone16k_arm64\/emu64a16k:15\/AE3A.240806.041\/12890756:user\/dev-keys"
+  },
+  "checks": [
+    {
+      "id": "EXEC",
+      "verdict": "PASS",
+      "detail": "Exit 0 · uid=10218 page_size=16384",
+      "elapsedMs": 116
+    },
+    {
+      "id": "WRITABLE",
+      "verdict": "PASS",
+      "detail": "execve ditolak dengan EACCES (13).",
+      "elapsedMs": 2
+    },
+    {
+      "id": "PTY",
+      "verdict": "PASS",
+      "detail": "Exit 0 · child_terminal=1 resize=1 ctrl_c_sigint=1",
+      "elapsedMs": 105
+    },
+    {
+      "id": "STORAGE",
+      "verdict": "PASS",
+      "detail": "Dua revisi UTF-8 tersimpan. Ruang bebas 5016 MiB.",
+      "elapsedMs": 8
+    },
+    {
+      "id": "IPV4",
+      "verdict": "PASS",
+      "detail": "Port 37207: koneksi lokal berhasil, bentrok ditolak, port tertutup.",
+      "elapsedMs": 229
+    },
+    {
+      "id": "IPV6",
+      "verdict": "PASS",
+      "detail": "Port 32779: koneksi lokal berhasil, bentrok ditolak, port tertutup.",
+      "elapsedMs": 223
+    },
+    {
+      "id": "PROOT",
+      "verdict": "PASS",
+      "detail": "Exit 0 · shell=ok child=ok symlink=ok",
+      "elapsedMs": 215
+    },
+    {
+      "id": "REACT",
+      "verdict": "PASS",
+      "detail": "Gateway Nginx, CRUD dan persistensi PostgreSQL lulus.",
+      "elapsedMs": 17281
+    },
+    {
+      "id": "LARAVEL",
+      "verdict": "UNTESTED",
+      "detail": "Memerlukan runtime, dependensi dan uji CRUD di perangkat.",
+      "elapsedMs": null
+    },
+    {
+      "id": "HOSTING",
+      "verdict": "UNTESTED",
+      "detail": "Memerlukan uji LAN, Tailscale, Tunnel, dan layar mati.",
+      "elapsedMs": null
+    }
+  ]
+}

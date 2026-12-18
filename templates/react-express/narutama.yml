@@ -1,0 +1,29 @@
+schema: 1
+name: catatan
+template: react-express
+runtime: auto
+database:
+  engine: postgresql
+  name: catatan
+  port: 5432
+services:
+  api:
+    cwd: backend
+    argv: ["node", "server.js"]
+    port: 8081
+    env:
+      HOST: "127.0.0.1"
+      PORT: "${self.port}"
+      DATABASE_URL: "${secret.databaseUrl}"
+    dependsOn: [database]
+    readiness: {kind: http, path: /health/ready}
+  web:
+    cwd: frontend
+    argv: ["node", "node_modules/vite/bin/vite.js", "--host", "127.0.0.1", "--port", "${self.port}", "--strictPort"]
+    port: 5173
+    readiness: {kind: http, path: /}
+gateway:
+  port: 8080
+  routes:
+    - {prefix: /api/, upstream: api, preservePrefix: true}
+    - {prefix: /, upstream: web, preservePrefix: true}

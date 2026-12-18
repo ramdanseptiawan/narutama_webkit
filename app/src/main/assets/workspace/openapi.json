@@ -1,0 +1,34 @@
+{
+  "openapi": "3.1.0",
+  "info": { "title": "Narutama Notes API", "version": "1.0.0" },
+  "paths": {
+    "/api/notes": {
+      "get": { "summary": "Daftar catatan", "responses": { "200": { "description": "Daftar catatan JSON" } } },
+      "post": {
+        "summary": "Buat catatan",
+        "requestBody": { "required": true, "content": { "application/json": {
+          "schema": { "$ref": "#/components/schemas/NoteInput" }, "example": { "body": "Catatan baru" }
+        } } },
+        "responses": { "201": { "description": "Catatan dibuat" }, "422": { "description": "Isi catatan tidak valid" } }
+      }
+    },
+    "/api/notes/{id}": {
+      "parameters": [{ "name": "id", "in": "path", "required": true, "schema": { "type": "string" } }],
+      "patch": {
+        "summary": "Edit catatan",
+        "requestBody": { "required": true, "content": { "application/json": {
+          "schema": { "$ref": "#/components/schemas/NoteInput" }, "example": { "body": "Catatan diperbarui" }
+        } } },
+        "responses": { "200": { "description": "Catatan diperbarui" }, "404": { "description": "Catatan tidak ditemukan" } }
+      },
+      "delete": {
+        "summary": "Hapus catatan",
+        "responses": { "204": { "description": "Catatan dihapus" }, "404": { "description": "Catatan tidak ditemukan" } }
+      }
+    }
+  },
+  "components": { "schemas": { "NoteInput": {
+    "type": "object", "required": ["body"],
+    "properties": { "body": { "type": "string", "minLength": 1, "maxLength": 500 } }
+  } } }
+}
